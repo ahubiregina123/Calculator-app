@@ -38,7 +38,6 @@ calculations.
  ---
 
  ## 👩‍💻 **Author**
----
 
 Ahubi Regina
 
