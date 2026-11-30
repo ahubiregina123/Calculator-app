@@ -8,5 +8,40 @@ calculations.
 
 ---
 
-# **📸 Preview**
-![My screenshot](Screenshot(555).png)
+## **📸 Preview**
+> **Live Demo Coming soon** <br>
+> Below is a screenshot of the user interface of the calculator web application
+> 
+![My screenshot](screenshot-calculator.png)
+
+---
+
+##  🚀Features
+  - ➕ Addition Operations
+  
+  - ➖ Subtraction Operations
+    
+  - ✖ Multiplication Operations
+    
+  - ➗ Division Operations
+
+---
+
+## 🧱 Tech Stack
+
+**🧰 Core Stack**
+- HTML
+
+**✏ UI & UX**
+- CSS
+
+ ---
+
+ ## 👩‍💻 **Author**
+---
+
+Ahubi Regina
+
+📧 reginaahubi0@gmail.com
+
+📞 +2349065507945
